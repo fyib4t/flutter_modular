@@ -21,6 +21,16 @@ class HomePage extends StatelessWidget {
               onPressed: () => Modular.to.pushNamed('/todo'),
               child: const Text('Go to Todo'),
             ),
+            const SizedBox(height: 16),
+            ElevatedButton(
+              onPressed: () => Modular.to.pushNamed('/riverpod'),
+              child: const Text('Go to Riverpod Counter'),
+            ),
+            const SizedBox(height: 16),
+            ElevatedButton(
+              onPressed: () => Modular.to.pushNamed('/getx'),
+              child: const Text('Go to GetX Counter'),
+            ),
           ],
         ),
       ),
